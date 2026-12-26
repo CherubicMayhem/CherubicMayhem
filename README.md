@@ -17,7 +17,11 @@
 <div align="center">
 ㅤㅤ<details>
 <summary>links</summary>
-will add later
+  ㅤㅤㅤㅤㅤㅤ
+<a href="https://cherubicmayhem.atabook.org/"> atabook </a>
+   ㅤ
+<a href="https://cherubicmayhem.carrd.co"> carrd </a>
+  ㅤㅤㅤㅤㅤㅤ
 </details>
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
