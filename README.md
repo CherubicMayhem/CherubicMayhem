@@ -12,7 +12,7 @@
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
 　　　　　<p align="center">ㅤ <img alt="Static Badge" src="https://img.shields.io/badge/scaramouche-calypso-crimson?style=flat-square&labelColor=indigo">
 
-<p align="center">ㅤ<img alt="Static Badge" src="https://img.shields.io/badge/sacrifices-64-gray?style=flat-square&labelColor=crimson">
+<p align="center">ㅤ<img alt="Static Badge" src="https://img.shields.io/badge/sacrifices-65-gray?style=flat-square&labelColor=crimson">
 
 </p></p>
 <div align="center">
